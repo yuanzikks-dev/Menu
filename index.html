@@ -1,0 +1,905 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Josie Sunset Corner Lombok - Menu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cinzel:wght@600;700;800;900&family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: #f3efe6;
+            color: #1c352d;
+            font-family: 'Montserrat', sans-serif;
+            display: flex;
+            justify-content: center;
+            padding: 0;
+            margin: 0;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 480px;
+            background-color: #f3efe6;
+            min-height: 100vh;
+            padding-bottom: 60px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.05);
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Top Header Banner */
+        .header-bg {
+            background: linear-gradient(135deg, #1c382b 0%, #2a4e3d 100%);
+            padding: 24px 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+
+        .logo-box {
+            background-color: #f3efe6;
+            border: 2px solid #333;
+            width: 100%;
+            padding: 25px 15px 20px 15px;
+            text-align: center;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        /* SVG Sun Icon exact layout */
+        .logo-svg-container {
+            width: 180px;
+            height: 50px;
+            margin-bottom: -15px;
+        }
+
+        /* Logo Title Josie */
+        .logo-title {
+            font-family: 'Alex Brush', cursive;
+            font-size: 76px;
+            line-height: 0.9;
+            margin-top: 0px;
+            margin-bottom: 8px;
+            display: inline-block;
+            white-space: nowrap;
+        }
+
+        .logo-title .j-red {
+            color: #800020;
+            font-weight: bold;
+        }
+
+        .logo-title .osie-black {
+            color: #0d0d0d;
+            font-weight: bold;
+        }
+
+        .logo-subtitle {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 16px;
+            font-weight: 900;
+            letter-spacing: 2px;
+            color: #000000;
+            margin-top: 0px;
+            text-transform: uppercase;
+        }
+
+        .logo-location {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 13px;
+            font-weight: 800;
+            letter-spacing: 1.5px;
+            color: #000000;
+            margin-top: 3px;
+            text-transform: uppercase;
+        }
+
+        /* Menu Bar */
+        .menu-title-bar {
+            text-align: center;
+            padding: 18px 0;
+            font-family: 'Cinzel', serif;
+            font-size: 26px;
+            font-weight: 700;
+            letter-spacing: 3px;
+            color: #1c352d;
+            background-color: #ebd2ba;
+        }
+
+        .content {
+            padding: 30px 24px;
+        }
+
+        /* Category Header */
+        .category-title {
+            font-family: 'Cinzel', serif;
+            font-size: 38px;
+            font-weight: 800;
+            color: #1c352d;
+            line-height: 0.95;
+            margin-top: 35px;
+            margin-bottom: 25px;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+        }
+
+        /* Menu Item */
+        .menu-item {
+            margin-bottom: 22px;
+            position: relative;
+        }
+
+        .item-header {
+            display: flex;
+            align-items: baseline;
+            margin-bottom: 4px;
+        }
+
+        .item-name {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 800;
+            font-size: 13.5px;
+            color: #1c352d;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            white-space: nowrap;
+        }
+
+        .item-dots {
+            flex-grow: 1;
+            border-bottom: 1px dotted #a39e93;
+            margin: 0 8px;
+            position: relative;
+            top: -3px;
+        }
+
+        .item-price {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 800;
+            font-size: 13.5px;
+            color: #1c352d;
+            white-space: nowrap;
+        }
+
+        .item-desc {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 11.5px;
+            color: #555450;
+            line-height: 1.4;
+            font-weight: 400;
+        }
+
+        /* Divider Line */
+        .divider-line {
+            width: 100%;
+            height: 1px;
+            background-color: #d1cbbe;
+            margin: 35px 0 10px 0;
+        }
+
+        /* Extra note */
+        .extra-note {
+            color: #d9534f;
+            font-size: 13px;
+            font-weight: 700;
+            margin-top: 15px;
+            margin-bottom: 25px;
+        }
+
+        /* Illustrations */
+        .pizza-illustration {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            margin: -10px 0 20px 0;
+        }
+
+        .burger-illustration {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            margin: 15px 0 25px 0;
+        }
+
+        .cocktail-illustration {
+            width: 100%;
+            display: flex;
+            justify-content: flex-end;
+            margin-top: -45px;
+            margin-bottom: 10px;
+            padding-right: 10px;
+        }
+
+        .sym {
+            font-weight: normal;
+            margin-right: 4px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <!-- Header / Logo -->
+    <div class="header-bg">
+        <div class="logo-box">
+            <!-- Sunset SVG Icon matching the picture -->
+            <div class="logo-svg-container">
+                <svg viewBox="0 0 200 65" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Red Sunset Half Circle -->
+                    <path d="M 82,30 A 18,18 0 0,1 118,30 Z" fill="#b0121b" />
+                    <path d="M 82,30 A 18,18 0 0,1 118,30" stroke="#777" stroke-width="1.5" fill="none" />
+                    <!-- Ellipse Rings around Sunset -->
+                    <ellipse cx="100" cy="30" rx="42" ry="6" stroke="#4a4a4a" stroke-width="2" fill="none"/>
+                    <ellipse cx="100" cy="32" rx="38" ry="5" stroke="#a09d98" stroke-width="1.5" fill="none"/>
+                    <!-- Wavy shoreline reflection underneath -->
+                    <path d="M 88,39 Q 100,43 112,39 Q 98,47 106,51 Q 97,54 102,57" stroke="#888888" stroke-width="1.5" fill="none" />
+                </svg>
+            </div>
+
+            <!-- Brand Name in Handwriting Style -->
+            <div class="logo-title">
+                <span class="j-red">J</span><span class="osie-black">osie</span>
+            </div>
+
+            <div class="logo-subtitle">SUNSET CORNER</div>
+            <div class="logo-location">LOMBOK - INDONESIA</div>
+        </div>
+    </div>
+
+    <!-- Menu Section Header -->
+    <div class="menu-title-bar">MENU</div>
+
+    <div class="content">
+
+        <!-- INDONESIAN FOOD -->
+        <div class="category-title">
+            INDONESIAN<br>FOOD
+        </div>
+
+        <div class="menu-item">
+            <div class="item-header">
+                <span class="item-name"><span class="sym">&#216;</span> NASI GORENG CHICKEN</span>
+                <span class="item-dots"></span>
+                <span class="item-price">50 K</span>
+            </div>
+            <div class="item-desc">Fried rice mixed with vegetable served deep fried chicken, tofu, tempe, egg and crackers.</div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-header">
+                <span class="item-name"><span class="sym">&#216;</span> NASI GORENG VEGETARIAN</span>
+                <span class="item-dots"></span>
+                <span class="item-price">45 K</span>
+            </div>
+            <div class="item-desc">Fried rice mixed vegetable served with fried egg, tofu, tempe and crackers.</div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-header">
+                <span class="item-name"><span class="sym">&#216;</span> NASI GORENG SEAFOOD</span>
+                <span class="item-dots"></span>
+                <span class="item-price">55 K</span>
+            </div>
+            <div class="item-desc">Fried rice mixed seafood, served with fried egg, tofu, tempe and crackers.</div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-header">
+                <span class="item-name"><span class="sym">&#216;</span> MIE GORENG CHICKEN</span>
+                <span class="item-dots"></span>
+                <span class="item-price">50 K</span>
+            </div>
+            <div class="item-desc">Fried noodle mixed with vegetable served with deep fried chiken, tempe, tofu, egg and crackers.</div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-header">
+                <span class="item-name"><span class="sym">&#216;</span> MIE GORENG VEGETARIAN</span>
+                <span class="item-dots"></span>
+                <span class="item-price">45 K</span>
+            </div>
+            <div class="item-desc">Fried noodle mixed vegetable served fried egg, tempe, tofu and crackers.</div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-header">
+                <span class="item-name"><span class="sym">&#216;</span> MIE GORENG SEAFOOD</span>
+                <span class="item-dots"></span>
+                <span class="item-price">55 K</span>
+            </div>
+            <div class="item-desc">Fried noodle mixed seafood, fried egg, tofu, tempe and crackers.</div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-header">
+                <span class="item-name"><span class="sym">&#216;</span> GADO-GADO</span>
+                <span class="item-dots"></span>
+                <span class="item-price">55 K</span>
+            </div>
+            <div class="item-desc">Steamed vegetables, tempe, tofu, fried egg with peanut sauce served with rice.</div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-header">
+                <span class="item-name"><span class="sym">&#216;</span> CHICKEN CURRY</span>
+                <span class="item-dots"></span>
+                <span class="item-price">65 K</span>
+            </div>
+            <div class="item-desc">Mixed slice chicken in curry sauce and coconut milk served with rice.</div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-header">
+                <span class="item-name"><span class="sym">&#216;</span> SEAFOOD CURRY</span>
+                <span class="item-dots"></span>
+                <span class="item-price">80 K</span>
+            </div>
+            <div class="item-desc">Mixed seafood in curry sauce as coconut milk, served with rice.</div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-header">
+                <span class="item-name"><span class="sym">&#216;</span> VEGETABLE CURRY</span>
+                <span class="item-dots"></span>
+                <span class="item-price">60 K</span>
+            </div>
+            <div class="item-desc">Mixed vegetables in curry sauce and coconut milk served with rice.</div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-header">
+                <span class="item-name"><span class="sym">&#216;</span> BEEF LOMBOK SAUCE (RENDANG)</span>
+                <span class="item-dots"></span>
+                <span class="item-price">80 K</span>
+            </div>
+            <div class="item-desc">Slice beef with special Lombok sauce served vegetable and rice</div>
+        </div>
+
+
+        <!-- PIZZA'S -->
+        <div class="category-title" style="margin-top: 50px;">
+            PIZZA'S
+        </div>
+
+        <div class="pizza-illustration">
+            <svg width="180" height="120" viewBox="0 0 200 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="120" cy="70" r="55" stroke="#f2a89f" stroke-width="1.5" fill="none"/>
+                <circle cx="160" cy="60" r="30" stroke="#fccb6e" stroke-width="6" fill="none"/>
+                <polygon points="30,40 160,95 120,135" fill="#ee6b55" stroke="#333" stroke-width="1"/>
+                <circle cx="65" cy="58" r="4" fill="#333"/>
+                <circle cx="95" cy="70" r="4" fill="#333"/>
+                <circle cx="125" cy="85" r="4" fill="#333"/>
+                <circle cx="98" cy="98" r="4" fill="#333"/>
+            </svg>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-header">
+                <span class="item-name">SPECIAL JOSIE</span>
+                <span class="item-dots"></span>
+                <span class="item-price">105K</span>
+            </div>
+            <div class="item-desc">(tomato, mozzarella, beef salami, pineapple, anchovies, chicken, black olive, paprika)</div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-header">
+                <span class="item-name">MEAT LOVER</span>
+                <span class="item-dots"></span>
+                <span class="item-price">115K</span>
+            </div>
+            <div class="item-desc">(tomato, mozzarella, smoked beef, beef, chicken, chili)</div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-header">
+                <span class="item-name">POLLO FUNGI</span>
+                <span class="item-dots"></span>
+                <span class="item-price">85K</span>
+            </div>
+            <div class="item-desc">(tomato, mozzarella, chicken, onion, mushroom)</div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-header">
+                <span class="item-name">SEA FOOD</span>
+                <span class="item-dots"></span>
+                <span class="item-price">95K</span>
+            </div>
+            <div class="item-desc">(tomato, mozzarella, cheese, squid, prawn, fish)</div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-header">
+                <span class="item-name">MARGARITA</span>
+                <span class="item-dots"></span>
+                <span class="item-price">75K</span>
+            </div>
+            <div class="item-desc">(tomato, mozzarella, basil, oregano, topped olive oil, tomato sauce)</div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-header">
+                <span class="item-name">KALZONE</span>
+                <span class="item-dots"></span>
+                <span class="item-price">95K</span>
+            </div>
+            <div class="item-desc">(tomato, mozzarella, garlic, salami beef, chicken, onion)</div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-header">
+                <span class="item-name">PETANI</span>
+                <span class="item-dots"></span>
+                <span class="item-price">80K</span>
+            </div>
+            <div class="item-desc">(tomato, mozzarella, mushroom, paprika, onion, black olive, oregano)</div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-header">
+                <span class="item-name">OLIVE</span>
+                <span class="item-dots"></span>
+                <span class="item-price">85K</span>
+            </div>
+            <div class="item-desc">(mozzarella, fetah cheese, parmesan cheese, garlic, olive)</div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-header">
+                <span class="item-name">BRIGAIDIR</span>
+                <span class="item-dots"></span>
+                <span class="item-price">95K</span>
+            </div>
+            <div class="item-desc">(tomato, mozzarella, mushroom, salami beef, olive, onion, fetah cheese)</div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-header">
+                <span class="item-name">HOT</span>
+                <span class="item-dots"></span>
+                <span class="item-price">85K</span>
+            </div>
+            <div class="item-desc">(tomato, mozzarella, chicken, salami beef, slice tomato, chili, garlic)</div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-header">
+                <span class="item-name">SUPRIME</span>
+                <span class="item-dots"></span>
+                <span class="item-price">90K</span>
+            </div>
+            <div class="item-desc">(tomato, mozzarella, onion, mushroom, salami beef, balck olive)</div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-header">
+                <span class="item-name">HAWAIIAN</span>
+                <span class="item-dots"></span>
+                <span class="item-price">90K</span>
+            </div>
+            <div class="item-desc">(tomato, mozzarella, pineapple, paprika, egg, salami beef)</div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-header">
+                <span class="item-name">CAPRICIOSA</span>
+                <span class="item-dots"></span>
+                <span class="item-price">85K</span>
+            </div>
+            <div class="item-desc">(tomato, mozzarella, salami beef, garlic, mushroom, onion)</div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-header">
+                <span class="item-name">DIAVOLA</span>
+                <span class="item-dots"></span>
+                <span class="item-price">90K</span>
+            </div>
+            <div class="item-desc">(tomato, mozzarella, salami beef, chicken, chili)</div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-header">
+                <span class="item-name">VEGETARIAN</span>
+                <span class="item-dots"></span>
+                <span class="item-price">80K</span>
+            </div>
+            <div class="item-desc">(tomato, mozzarella, onion, mix vegetable)</div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-header">
+                <span class="item-name">MARINARA</span>
+                <span class="item-dots"></span>
+                <span class="item-price">85K</span>
+            </div>
+            <div class="item-desc">(tomato, mozzarella, anchovies, olive, fetah cheese)</div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-header">
+                <span class="item-name">CALABRESE</span>
+                <span class="item-dots"></span>
+                <span class="item-price">85K</span>
+            </div>
+            <div class="item-desc">(tomato, mozzarella, salami beef, mushroom, onion)</div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-header">
+                <span class="item-name">PEPPERONI</span>
+                <span class="item-dots"></span>
+                <span class="item-price">85K</span>
+            </div>
+            <div class="item-desc">(tomato, mozzarella, pepperoni, paprika, basil, oregano)</div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-header">
+                <span class="item-name">BOLOGNESE</span>
+                <span class="item-dots"></span>
+                <span class="item-price">90K</span>
+            </div>
+            <div class="item-desc">(tomato, mozzarella, caret minced beef)</div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-header">
+                <span class="item-name">SMARTIM</span>
+                <span class="item-dots"></span>
+                <span class="item-price">85K</span>
+            </div>
+            <div class="item-desc">(tomato, mozzarella, prawn, mix vegetable)</div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-header">
+                <span class="item-name">CARBONARA</span>
+                <span class="item-dots"></span>
+                <span class="item-price">95K</span>
+            </div>
+            <div class="item-desc">(tomato, mozzarella, salami beef, egg, garlic, milk)</div>
+        </div>
+
+
+        <!-- BURGERS & SANDWICH -->
+        <div class="category-title" style="margin-top: 50px;">
+            BURGERS<br>&<br>SANDWICH
+        </div>
+
+        <div class="burger-illustration">
+            <svg width="150" height="100" viewBox="0 0 160 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M30 45 C30 20, 130 20, 130 45 Z" fill="#f1b83d" stroke="#1c352d" stroke-width="2"/>
+                <circle cx="65" cy="30" r="1.5" fill="#333"/>
+                <circle cx="80" cy="25" r="1.5" fill="#333"/>
+                <circle cx="100" cy="32" r="1.5" fill="#333"/>
+                <rect x="25" y="47" width="110" height="8" rx="2" fill="#ef5350" stroke="#1c352d" stroke-width="2"/>
+                <rect x="28" y="57" width="104" height="14" rx="3" fill="#1c352d"/>
+                <path d="M32 73 C32 73, 30 88, 80 88 C130 88, 128 73, 128 73 Z" fill="#8cb388" stroke="#1c352d" stroke-width="2"/>
+            </svg>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-header">
+                <span class="item-name"><span class="sym">&#216;</span> BEEF BURGER</span>
+                <span class="item-dots"></span>
+                <span class="item-price">75 K</span>
+            </div>
+            <div class="item-desc">Served with french-fries</div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-header">
+                <span class="item-name"><span class="sym">&#216;</span> CHICKEN BURGER</span>
+                <span class="item-dots"></span>
+                <span class="item-price">75 K</span>
+            </div>
+            <div class="item-desc">Served with french-fries</div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-header">
+                <span class="item-name"><span class="sym">&#216;</span> CHICKEN SANDWICH</span>
+                <span class="item-dots"></span>
+                <span class="item-price">75 K</span>
+            </div>
+            <div class="item-desc">Served with french-fries</div>
+        </div>
+
+
+        <!-- SMALL BITES -->
+        <div class="category-title" style="margin-top: 50px;">
+            SMALL<br>BITES
+        </div>
+
+        <div class="menu-item">
+            <div class="item-header">
+                <span class="item-name"><span class="sym">&#216;</span> FRENCH FRIES</span>
+                <span class="item-dots"></span>
+                <span class="item-price">35 K</span>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-header">
+                <span class="item-name"><span class="sym">&#216;</span> CHICKEN NUGGET</span>
+                <span class="item-dots"></span>
+                <span class="item-price">35 K</span>
+            </div>
+        </div>
+
+        <div class="divider-line"></div>
+
+        <!-- DRINKS -->
+        <div class="category-title" style="margin-top: 40px; font-size: 46px;">
+            DRINKS
+        </div>
+
+        <div class="divider-line" style="margin-top: 10px; margin-bottom: 30px;"></div>
+
+        <!-- BEERS -->
+        <div class="category-title" style="font-size: 32px; margin-top: 20px;">
+            BEERS
+        </div>
+
+        <div class="menu-item">
+            <div class="item-header">
+                <span class="item-name">SMALL BINTANG REGULAR</span>
+                <span class="item-dots"></span>
+                <span class="item-price">45K</span>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-header">
+                <span class="item-name">SMALL BINTANG RADLER</span>
+                <span class="item-dots"></span>
+                <span class="item-price">45K</span>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-header">
+                <span class="item-name">SMALL BINTANG KRISTAL</span>
+                <span class="item-dots"></span>
+                <span class="item-price">50K</span>
+            </div>
+        </div>
+
+        <div class="divider-line"></div>
+
+        <!-- SOFTDRINK -->
+        <div class="category-title" style="font-size: 32px; margin-top: 20px;">
+            SOFTDRINK
+        </div>
+
+        <div class="menu-item">
+            <div class="item-header">
+                <span class="item-name">COKE</span>
+                <span class="item-dots"></span>
+                <span class="item-price">15K</span>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-header">
+                <span class="item-name">COKE ZERO</span>
+                <span class="item-dots"></span>
+                <span class="item-price">15K</span>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-header">
+                <span class="item-name">SPRITE</span>
+                <span class="item-dots"></span>
+                <span class="item-price">15K</span>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-header">
+                <span class="item-name">SODA WATER</span>
+                <span class="item-dots"></span>
+                <span class="item-price">15K</span>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-header">
+                <span class="item-name">TONIC WATER</span>
+                <span class="item-dots"></span>
+                <span class="item-price">15K</span>
+            </div>
+        </div>
+
+        <div class="divider-line"></div>
+
+        <!-- JUICES -->
+        <div class="category-title" style="font-size: 32px; margin-top: 20px;">
+            JUICES
+        </div>
+
+        <div class="menu-item">
+            <div class="item-header">
+                <span class="item-name">WATERMELON</span>
+                <span class="item-dots"></span>
+                <span class="item-price">25K</span>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-header">
+                <span class="item-name">PINEAPPLE</span>
+                <span class="item-dots"></span>
+                <span class="item-price">25K</span>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-header">
+                <span class="item-name">MANGO</span>
+                <span class="item-dots"></span>
+                <span class="item-price">30K</span>
+            </div>
+        </div>
+
+        <div class="divider-line"></div>
+
+        <!-- SMOOTHIES -->
+        <div class="category-title" style="font-size: 32px; margin-top: 20px;">
+            SMOOTHIES
+        </div>
+
+        <div class="menu-item">
+            <div class="item-header">
+                <span class="item-name">PINK SMOOTHIES</span>
+                <span class="item-dots"></span>
+                <span class="item-price">50K</span>
+            </div>
+            <div class="item-desc">(Banana, manggo, strawberry, milk)</div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-header">
+                <span class="item-name">RED SMOOTHIES</span>
+                <span class="item-dots"></span>
+                <span class="item-price">50K</span>
+            </div>
+            <div class="item-desc">(Banana, dragon fruit, strawberry, milk)</div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-header">
+                <span class="item-name">BERRY SMOOTHIES</span>
+                <span class="item-dots"></span>
+                <span class="item-price">50K</span>
+            </div>
+            <div class="item-desc">(Banana, blueberry, strawberry, milk)</div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-header">
+                <span class="item-name">BANANA PEANUT BUTTER</span>
+                <span class="item-dots"></span>
+                <span class="item-price">50K</span>
+            </div>
+            <div class="item-desc">(Banana, peanut butter, cereal, milk)</div>
+        </div>
+
+        <div class="extra-note">*10k extra for oat milk</div>
+
+        <div class="divider-line"></div>
+
+        <!-- COCKTAILS -->
+        <div class="cocktail-illustration">
+            <svg width="100" height="90" viewBox="0 0 100 90" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="70" cy="18" r="10" stroke="#ee6b55" stroke-width="1.5" fill="none"/>
+                <path d="M20 15 L80 20 L65 70 L35 65 Z" stroke="#1c352d" stroke-width="1.5" fill="none"/>
+                <path d="M25 35 L75 39 L68 60 L38 57 Z" fill="#f4b3a4"/>
+                <line x1="50" y1="68" x2="48" y2="85" stroke="#1c352d" stroke-width="2"/>
+            </svg>
+        </div>
+
+        <div class="category-title" style="font-size: 32px; margin-top: 0px;">
+            COCKTAILS
+        </div>
+
+        <div class="menu-item">
+            <div class="item-header">
+                <span class="item-name">MOJITO</span>
+                <span class="item-dots"></span>
+                <span class="item-price">70K</span>
+            </div>
+            <div class="item-desc">(Rum, mint leaf, lime, simple syrup, soda water)</div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-header">
+                <span class="item-name">MARGARITA</span>
+                <span class="item-dots"></span>
+                <span class="item-price">75K</span>
+            </div>
+            <div class="item-desc">(Tequila, triple sec, simple syrup, lime)</div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-header">
+                <span class="item-name">PINEAPPLE MARTINI</span>
+                <span class="item-dots"></span>
+                <span class="item-price">75K</span>
+            </div>
+            <div class="item-desc">(Vodka, pineapple, triple sec, simple syrup, lime)</div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-header">
+                <span class="item-name">PORNSTAR MARTINI</span>
+                <span class="item-dots"></span>
+                <span class="item-price">85K</span>
+            </div>
+            <div class="item-desc">(Vodka, passion fruit, triple sec, simple syrup, lime)</div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-header">
+                <span class="item-name">STRAWBERRY DAIQURY</span>
+                <span class="item-dots"></span>
+                <span class="item-price">85K</span>
+            </div>
+            <div class="item-desc">(Rum, strawberry, simple syrup, triple sec, lime)</div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-header">
+                <span class="item-name">MANGO DAIQURY</span>
+                <span class="item-dots"></span>
+                <span class="item-price">85K</span>
+            </div>
+            <div class="item-desc">(Rum, manggo, simple syrup, triple sec, lime)</div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-header">
+                <span class="item-name">LA - LOU</span>
+                <span class="item-dots"></span>
+                <span class="item-price">110K</span>
+            </div>
+            <div class="item-desc">(Spicy rum, pineapple, simple syrup, lime, cranberry)</div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-header">
+                <span class="item-name">GI - JO</span>
+                <span class="item-dots"></span>
+                <span class="item-price">110K</span>
+            </div>
+            <div class="item-desc">(Whiskey, sambuca, symple syrup, Lime)</div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-header">
+                <span class="item-name">PINKY SHIT</span>
+                <span class="item-dots"></span>
+                <span class="item-price">110K</span>
+            </div>
+            <div class="item-desc">(Tequila, cranberry, triple sec, simple syrup, lime)</div>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>
